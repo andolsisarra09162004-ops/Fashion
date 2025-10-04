@@ -1,0 +1,97 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+header {
+  background-color: #333;       
+  color: white;                  
+  display: flex;                 
+  justify-content: space-between;
+  align-items: center;           
+  padding: 10px 20px;            
+  position: sticky;              
+  top: 0;                       
+  z-index: 1000;               }
+
+
+nav a {
+  color: white;               
+    text-decoration: none;       
+  margin: 0 10px;                
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc00;                
+}
+
+
+#produits {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.produits-container {
+  display: flex;                 
+  justify-content: center;       
+  flex-wrap: wrap;               
+  gap: 20px;                     
+}
+
+.produit {
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.produit img {
+  width: 100%;                   
+  border-radius: 10px;
+}
+
+.produit h3 {
+  color: #333;
+  margin-top: 10px;
+}
+
+.produit p {
+  font-size: 14px;
+  color: #666;
+}
+
+button {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+
+@media (max-width: 768px) {
+  .produits-container {
+    flex-direction: column;      
+    align-items: center;
+  }
+}
